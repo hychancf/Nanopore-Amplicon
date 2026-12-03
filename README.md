@@ -11,6 +11,7 @@ A Linux command-line pipeline for analyzing Oxford Nanopore amplicon sequencing 
 6. Chimera removal
 7. Consensus polishing (Racon)
 
+
 1. Quality Control
    Read quality is assessed using NanoPlot. For a full list of available parameters, see the https://github.com/wdecoster/nanoplot .
 ```
