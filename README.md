@@ -51,7 +51,7 @@ qiime vsearch dereplicate-sequences --i-sequences single-end-demux.qza --p-no-de
 Features are clustered de novo into OTUs at 97% identity. See [vsearch cluster-features-de-novo](https://docs.qiime2.org/2024.10/plugins/available/vsearch/cluster-features-de-novo/).
 Note: If you have a reference database, you can use `cluster-features-closed-reference` instead.
 ```
-qiime vsearch cluster-features-de-novo --i-table table.qza --i-sequences rep-seqs.qza --p-perc-identity <0-100> --o-clustered-table table-97.qza --o-clustered-sequences rep-seqs-97.qza --p-threads 70
+qiime vsearch cluster-features-de-novo --i-table table.qza --i-sequences rep-seqs.qza --p-perc-identity <0-1> --o-clustered-table table-97.qza --o-clustered-sequences rep-seqs-97.qza --p-threads 70
 ```
 
 6. Remove chimeric feature sequences
