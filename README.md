@@ -12,6 +12,14 @@ A Linux command-line pipeline for analyzing Oxford Nanopore amplicon sequencing 
 7. Consensus polishing (Racon)
 
 
+#Requirements
+Before you start, make sure the following tools are installed:
+- [NanoPlot](https://github.com/wdecoster/NanoPlot)
+- [chopper](https://github.com/wdecoster/chopper)
+- [QIIME 2](https://qiime2.org/) (tested with version 2024.10)
+- [minimap2](https://github.com/lh3/minimap2)
+- [Racon](https://github.com/lbcb-sci/racon)
+
 1. Quality Control
    Read quality is assessed using NanoPlot. For a full list of available parameters, see the https://github.com/wdecoster/nanoplot .
 ```
